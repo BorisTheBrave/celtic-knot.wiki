@@ -38,3 +38,5 @@ Crossing settings are only used when the aligned handle type is selected above. 
 ![Thickness](images/thickness.png)
 
 Setting a non-zero thickness simply and sets a circle or that radius as the Bevel Object of the created path, and converts to mesh. This feature is mostly to facilitate previewing, I suggest you put this back to zero when done previewing, as it is much easier to manipulate a Curve object than a Mesh.
+
+**Warning**: Setting a non-zero thickness can be very slow for large meshes.
