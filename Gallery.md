@@ -11,3 +11,10 @@ The tool can make various woven materials too.
 
 ![](images/shirt2.png)
 
+Rendering ribbons
+
+![](images/suzanne_ribbons.png)
+
+The difference between celtic weaving (left) and twill weaving (right)
+
+![](images/twill_plane.png)
